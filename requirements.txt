@@ -1,0 +1,6 @@
+ollama
+ddgs
+edge-tts
+mlx-whisper
+sherpa-onnx
+sounddevice

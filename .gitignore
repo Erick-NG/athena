@@ -1,0 +1,19 @@
+
+# Historial y datos personales
+historial.json
+memoria.json
+
+# Archivos de audio
+*.mp3
+*.wav
+
+# Caché
+__pycache__/
+
+# Paquete comprimido del modelo
+modelos/modelo.tar.bz2
+
+# Modelos ONNX sin cuantizar
+modelos/**/encoder-epoch-12-avg-2-chunk-16-left-64.onnx
+modelos/**/decoder-epoch-12-avg-2-chunk-16-left-64.onnx
+modelos/**/joiner-epoch-12-avg-2-chunk-16-left-64.onnx
