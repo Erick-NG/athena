@@ -17,3 +17,8 @@ modelos/modelo.tar.bz2
 modelos/**/encoder-epoch-12-avg-2-chunk-16-left-64.onnx
 modelos/**/decoder-epoch-12-avg-2-chunk-16-left-64.onnx
 modelos/**/joiner-epoch-12-avg-2-chunk-16-left-64.onnx
+
+# Archivos auxiliares del modelo
+modelos/sherpa-onnx-kws-zipformer-gigaspeech-3.3M-2024-01-01/keywords.txt
+modelos/sherpa-onnx-kws-zipformer-gigaspeech-3.3M-2024-01-01/keywords_raw.txt
+modelos/sherpa-onnx-kws-zipformer-gigaspeech-3.3M-2024-01-01/test_wavs/
